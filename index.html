@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Fine Day for Ditta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+
+<body>
+  <!-- Audio Player -->
+  <div class="audio-control" id="audioControl">
+    <button id="musicToggle">Manage Music 🎵</button>
+    <audio id="bgMusic" loop>
+      <!-- Ganti 'vitamin-u.mp3' dengan file musik asli di folder public/music/ atau src/ -->
+      <!-- Untuk sekarang saya set ke placeholder atau file yang harus Anda masukkan -->
+      <source src="./paul.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="greeting" class="hero-section">
+    <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+      <!-- Foto Ditta dihapus sesuai request -->
+      <h1>Selamat Ulang Tahun yang ke-28, <br><span class="highlight">Ditta Febrian Pramudyana. ❤️</span></h1>
+      <p class="subtitle">Hari ini bukan sekadar angka, tapi tentang semua perjalanan yang sudah kamu lalui. Dan 14
+        Februari nanti, aku ingin merayakannya bersamamu.</p>
+      <button id="startJourneyBtn" class="cta-button">Lihat Kejutanmu ↓</button>
+    </div>
+  </section>
+
+  <!-- Itinerary Section -->
+  <section id="journey" class="timeline-section">
+    <h2 data-aos="fade-up">Your Itinerary</h2>
+    <div class="timeline">
+
+      <!-- Item 1 -->
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-content">
+          <div class="time">09:00 WIB</div>
+          <h3>Awali Hari dengan Tenang</h3>
+          <p class="location">Breakfast & Coffee @ Shophaus Menteng</p>
+          <p class="description">Mulai harimu dengan tenang. Sesuap sarapan dan aroma kopi untuk mengawali petualangan
+            kita.</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-content">
+          <div class="time">13:00 WIB</div>
+          <h3>Waktunya Bersenang-senang</h3>
+          <p class="location">Fun Time @ Moja Museum</p>
+          <p class="description">Ayo sedikit bermain! Tertawa, berputar, dan buat memori lucu di antara warna-warni
+            Moja.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="timeline-item" data-aos="fade-right">
+        <div class="timeline-content">
+          <div class="time">16:30 WIB</div>
+          <h3>Menikmati Sore</h3>
+          <p class="location">Golden Hour @ Taman Literasi Martha Tiahahu</p>
+          <p class="description">Duduk sejenak di bawah langit sore. Menikmati tenang sebelum hari berakhir.</p>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="timeline-item" data-aos="fade-left">
+        <div class="timeline-content">
+          <div class="time">19:00 WIB</div>
+          <h3>Sajian Penutup Terbaik</h3>
+          <p class="location">Dinner @ Warpopski</p>
+          <p class="description">Menutup hari dengan rasa yang paling jujur. Selamat makan malam, Sayang.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Invitation Section -->
+  <section id="invitation" class="invitation-section">
+    <div class="invitation-content" data-aos="zoom-in">
+      <h2>Save the Date</h2>
+      <p class="note">Jadi, apakah kamu siap untuk petualangan ini? Sabtu, 14 Februari, jam 8 pagi aku jemput ya?</p>
+      <button id="readyBtn" class="primary-button">Aku Siap! 🎉</button>
+    </div>
+  </section>
+
+  <!-- Secret Message Section -->
+  <section id="secret-message" class="secret-section">
+    <div class="secret-content">
+      <p class="secret-instruction">Masukkan tanggal jadian kita (DDMMYY) untuk membuka pesan rahasia...</p>
+      <div class="input-group">
+        <input type="password" id="secretCode" placeholder="DDMMYY" maxlength="8">
+        <button id="unlockBtn">💌</button>
+      </div>
+      <div id="hiddenMessage" class="hidden-message">
+        <p>Benar! Sejak hari itu sampai hari ini, nggak ada yang berubah. Sayangku ke kamu tetap sama, bahkan bertambah.
+          Makasih ya sudah tumbuh sejauh ini. Aku tahu 28 bukan angka yang mudah, tapi aku bangga banget liat kamu yang
+          sekarang. Terima kasih sudah mengizinkan aku jadi bagian dari perjalananmu. I'm so lucky to have you. Sampai
+          ketemu hari Sabtu!</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
